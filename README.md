@@ -34,11 +34,11 @@ A premium coffee shop experienced a 25% sales decline due to combined impacts of
 5. **Insight Generation**: Business strategy recommendations based on findings
 
 ## 🚀 How to Explore This Project
-1. View the Power BI dashboard screenshots in `/visuals`
+1. View the Power BI dashboard screenshots in [visuals](https://github.com/DenzilKachidza/Coffee-shop-business-intelligence/blob/2756eb456435779508f9f9f4b4629bc50ae15d8e/Monthly%20reports.pbix)
 2. Check the Excel analysis file for detailed calculations
 3. Read the business insights document for strategic recommendations
 
 ## 📞 Contact
 Denzil Kachidza  
 Email: denzilkachidza@gmail.com  
-LinkedIn: linkedin.com/in/denzil-kachidza-26
+LinkedIn: www.linkedin.com/in/denzil-kachidza-63557a389
